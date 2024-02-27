@@ -59,3 +59,20 @@ Edges $\\{1,2\\}$ and $\\{2,3\\}$ are black edges, and $\\{4,5\\}$ and $\\{4,6\\
 
 # Output
 
+The output to standard output (stdout) of the `hydraprimex` program is either:
+- contraction lines formatted as `x y`, where vertex `y` is merged into `x` (default), or
+- twin-width i.e., maximum red degree during contractions (when `--tww` is specified).
+
+Here is an example:
+
+```
+1 2
+1 3
+4 5
+4 6
+1 6
+```
+
+Additionally, log messages will be output in standard error (stderr).
+You may filter messages by `-l` or `--log-level` and disable colored logging by `--no-color`.
+ 

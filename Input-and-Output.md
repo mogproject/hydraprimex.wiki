@@ -13,8 +13,8 @@ We extend the PACE 2023 input format ([PACE 2023 - Input and Output](https://pac
   - `twwe` the *problem descriptor* (short for TWin-Width Extended);
   - `{n}` the number of vertices ($n$) in $G$;
   - `{m}` the number of edges ($m$) in $G$;
-  - `{ub}` (optional) a known upper-bound of the twin-width of the input graph.
-  - `{lb}` (optional) a known lower-bound of the twin-width of the input graph.
+  - `{ub}` (optional) a known upper bound of the twin-width of the input graph.
+  - `{lb}` (optional) a known lower bound of the twin-width of the input graph.
 - The p-line is unique and no other line starts with `p`.
 
 ### Vertex list
@@ -75,4 +75,7 @@ Here is an example:
 
 Additionally, log messages will be output in standard error (stderr).
 You may filter messages by `-l` or `--log-level` and disable colored logging by `--no-color`.
- 
+
+### Special Case
+
+The solver outputs nothing if the given upper bound is proven to be optimal.
